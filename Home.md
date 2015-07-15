@@ -7,3 +7,4 @@ Use a local npm folder to avoid haveing to sudo everything. Add ```prefix=${HOME
 # TODO
 * Describe jshint
 * Development process
+* Explain coding conventions in angular etc.
