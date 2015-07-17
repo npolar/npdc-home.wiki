@@ -53,6 +53,7 @@ A function with angular DI should look like this:
     /**
     * @ngInject
     */
-    var DatasetShowController = function ($scope, $controller, Dataset) { ... }
+    var MyController = function ($scope, $controller, MyModel) { ... }
 
 # Coding conventions
+Apart from the rules set up in JSHint, we follow Dogge: http://javascript.crockford.com/code.html
