@@ -49,6 +49,7 @@ A Browserify transform bundles all our views in the app bundle and registers the
 Angular has a powerful DI system which we gladly utilize. The DI syntax in angular comes in two flavors, a verbose version and a not so verbose version. Of course we want to use the non verbose version but that is not compatible with minifying the code. The solution is to use the non verbose version + a annotation (still less verbose).
 
 A function with angular DI should look like this:
+
     /**
     * @ngInject
     */
