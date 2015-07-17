@@ -19,10 +19,18 @@ Browserify is a bundling tool lets us use the Node.js module system in the brows
 ## JSHint
 JSHint is a static code analyzer that help us find errors in code and enforce coding conventions. JSHint is ran in the gulp build process but can also be configured to run on file save in most editors. The configuration for JSHint is located in ```.jshintrc``` in ```npdc-gulp```. JSHint will start looking for this file in the same directory as the file that's being linted. If not found, it will move one level up the directory tree all the way up to the filesystem root. So just symlink this file to your home folder and enable jshint in your editor and you should be all set!
 
-# Application framework
+## Testing
+We use mocha test framework (http://mochajs.org/) with should.js syntax (http://shouldjs.github.io/) for unit testing. Tests live alongside the source code and as long as their filenames end with *Spec.js they are automatically picked up by gulp.
 
-## Angular
+## Development workflow
+Clone or create a new git repo, all repos need the following files and folders:
+* src/
+** app.js
+** index.html
+* .gitignore
+* package.json
+* gruntfile.js 
 
-# Testing
+## Release and deploy
 
-# Release and deploy
+# Angular
