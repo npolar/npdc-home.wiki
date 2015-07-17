@@ -32,8 +32,11 @@ Clone or create a new git repo, all repos need the following files and folders:
 * gruntfile.js
 
 Once you have that you should:
-1. ```npm install``` to get all dependencies
-2. ```gulp``` to run the development environment
+
+1 ```npm install``` to get all dependencies
+2 ```gulp``` to run the development environment
+
+You can list all available gulp tasks with ```gulp --tasks``` and run each one individually. e.g. ```gulp lint```.
 
 ## Release and deploy
 TODO
