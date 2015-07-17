@@ -38,6 +38,14 @@ Once you have that you should:
 
 You can list all available gulp tasks with ```gulp --tasks``` and run each one individually. e.g. ```gulp lint```.
 
+### Working on app and dependency simultaneously
+Say you want to work on ```angular-npolar``` together with you app. Easy! ```npm link``` sets up symlinks for you.
+
+1. ```npm link``` in ```angular-npolar```
+1. ```npm link angular-npolar``` in your app
+
+Details at https://docs.npmjs.com/cli/link
+
 ## Release and deploy
 Deploy is done with gulp tasks ```deploy-test``` or ```deploy-prod```.
 
