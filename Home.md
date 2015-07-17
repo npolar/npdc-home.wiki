@@ -46,6 +46,8 @@ Say you want to work on ```angular-npolar``` together with you app. Easy! ```npm
 
 Details at https://docs.npmjs.com/cli/link
 
+To revert back to using the dependency declared in package.json use ```npm unlink``` followed by ```npm update```.
+
 ## Release and deploy
 Deploy is done with gulp tasks ```deploy-test``` or ```deploy-prod```.
 
