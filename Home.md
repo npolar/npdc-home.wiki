@@ -25,8 +25,8 @@ We use mocha test framework (http://mochajs.org/) with should.js syntax (http://
 ## Development workflow
 Clone or create a new git repo, all repos need the following files and folders:
 * src/
-* * app.js
-* * index.html
+    * app.js
+    * index.html
 * .gitignore
 * package.json
 * gruntfile.js 
