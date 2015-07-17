@@ -39,7 +39,7 @@ Once you have that you should:
 You can list all available gulp tasks with ```gulp --tasks``` and run each one individually. e.g. ```gulp lint```.
 
 ## Release and deploy
-TODO
+Deploy is done with gulp tasks ```deploy-test``` or ```deploy-prod```.
 
 # Angular
 Our applications are built with Angular.js v1.x https://angularjs.org/
