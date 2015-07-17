@@ -29,8 +29,29 @@ Clone or create a new git repo, all repos need the following files and folders:
     * index.html
 * .gitignore
 * package.json
-* gruntfile.js 
+* gruntfile.js
+
+Once you have that you should:
+1. ```npm install``` to get all dependencies
+2. ```gulp``` to run the development environment
 
 ## Release and deploy
+TODO
 
 # Angular
+Our applications are built with Angular.js v1.x https://angularjs.org/
+There are some notable design decisions with regard to angular.
+
+## The template cache
+A Browserify transform bundles all our views in the app bundle and registers them in the $tempalteCahce service (https://docs.angularjs.org/api/ng/service/$templateCache). This is a optimization to avoid having to get views over http.
+
+## Dependency injection
+Angular has a powerful DI system which we gladly utilize. The DI syntax in angular comes in two flavors, a verbose version and a not so verbose version. Of course we want to use the non verbose version but that is not compatible with minifying the code. The solution is to use the non verbose version + a annotation (still less verbose).
+
+A function with angular DI should look like this:
+    /**
+    * @ngInject
+    */
+    var DatasetShowController = function ($scope, $controller, Dataset) { ... }
+
+# Coding conventions
