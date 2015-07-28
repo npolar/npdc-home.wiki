@@ -79,4 +79,4 @@ A function with angular DI should look like this:
 Apart from the rules set up in JSHint, we follow Dogge: http://javascript.crockford.com/code.html
 
 # ES2015
-The stack has support fpr ES2015 via babel. To ensure crossbrowser compatability you app should ```require('babelify/polyfill')``` if you use ES2015 features.
+The stack has support for ES2015 via babel. To ensure crossbrowser compatability you app should ```require('babelify/polyfill')``` if you use ES2015 features.
