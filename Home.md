@@ -50,7 +50,13 @@ Details at https://docs.npmjs.com/cli/link
 To revert back to using the dependency declared in package.json use ```npm unlink``` followed by ```npm update```.
 
 ## Release and deploy
-Deploy is done with gulp tasks ```deploy-test``` or ```deploy-prod```.
+Deploy is done with gulp tasks ```deploy-test``` or ```release```.
+
+### deploy-test
+Does just that, builds and deploys to test environment.
+
+### release
+This task has a bit more going on, it builds, bumps semver version, tags and deploys.
 
 # Angular
 Our applications are built with Angular.js v1.x https://angularjs.org/
@@ -71,3 +77,6 @@ A function with angular DI should look like this:
 
 # Coding conventions
 Apart from the rules set up in JSHint, we follow Dogge: http://javascript.crockford.com/code.html
+
+# ES2015
+The stack has support fpr ES2015 via babel. To ensure crossbrowser compatability you app should ```require('babelify/polyfill')``` if you use ES2015 features.
