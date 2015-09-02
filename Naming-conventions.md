@@ -16,5 +16,6 @@ Same as projects.
 ```UpperCamelCased.js``` for files exporting a constructor function.
 
 # Templates
+Lower case dash separated.
 
-    camelCased.html
+    lower-dased.html
