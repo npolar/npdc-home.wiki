@@ -33,7 +33,7 @@ Clone or create a new git repo, all repos need the following files and folders:
     * index.html
 * .gitignore
 * package.json
-* gruntfile.js
+* gulpfile.js
 
 Once you have that you should:
 
@@ -41,6 +41,14 @@ Once you have that you should:
 1. ```gulp``` to run the development environment
 
 You can list all available gulp tasks with ```gulp --tasks``` and run each one individually. e.g. ```gulp lint```.
+
+### npdc-common
+For apps in production, make sure to point to a stable major version of npdc-common to avoid breakage:
+```js
+let config = npdcGulp.baseConfig;
+config.COMMON_VERSION = '2';
+npdcGulp.loadAppTasks(gulp, config);
+```
 
 ### Working on app and dependency simultaneously
 Say you want to work on ```angular-npolar``` together with you app. Easy! ```npm link``` sets up symlinks for you.
